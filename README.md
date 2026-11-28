@@ -172,7 +172,22 @@
 
 ---
 
-## 🚀 03 // Latest Builds — New Projects (2025 – 2026)
+## 🐾 03 // Elite Vet — Veterinary Care Ecosystem
+
+A multi-app veterinary platform built under the **Elite-Vet** organization. Source code is private, so no repository links are shown.
+
+| Application | Purpose | Stack | Access |
+| :--- | :--- | :--- | :---: |
+| **Elite Vet — Clinic App** | Core clinic management application. | `TypeScript` | 🔒 Private |
+| **Elite Vet Admin** | Back-office admin dashboard for the platform. | `TypeScript` | 🔒 Private |
+| **Elite Vet Website** | Public-facing website. | `TypeScript` | 🔒 Private |
+| **ONX Van Driver App** | Mobile app for mobile-clinic van drivers, built with Expo. | `TypeScript` `Expo` `React Native` | 🔒 Private |
+| **ONX Parent App** | Companion app for pet owners. | `TypeScript` | 🔒 Private |
+| **Staging Environment** | Isolated staging copy of the clinic app with separate code, database and URL. | `TypeScript` | 🔒 Private |
+
+---
+
+## 🚀 04 // Latest Builds — New Projects (2025 – 2026)
 
 Recent work spanning ERP engines, desktop POS, accounting, middleware and booking systems.
 
@@ -209,7 +224,7 @@ Recent work spanning ERP engines, desktop POS, accounting, middleware and bookin
 
 ---
 
-## 📦 04 // Verified Open-Source Packages & GitHub Repositories
+## 📦 05 // Verified Open-Source Packages & GitHub Repositories
 
 Direct links to my core open-source SDKs, FinTech gateways, and enterprise repositories:
 
@@ -245,7 +260,7 @@ Direct links to my core open-source SDKs, FinTech gateways, and enterprise repos
 
 ---
 
-## 💼 05 // Executive Career Timeline & Contact
+## 💼 06 // Executive Career Timeline & Contact
 
 - **Senior Software Engineer & ERP Architect** — **Eyein Technology / Bander Trading Co.** *(2023 – Present | Riyadh, Saudi Arabia 🇸🇦)*
   - Architected **Evix Cloud ERP** (serving **500+ enterprise clients**) and real-time logistics infrastructure (**7,000+ active delivery agents**).
