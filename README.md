@@ -19,6 +19,32 @@
   <img src="./assets/architecture-bento.svg" width="100%" alt="Architectural Stack & Core Competencies" />
 </div>
 
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+</div>
+
+<br/>
+
+<table align="center">
+  <tr>
+    <td align="center"><h2>500+</h2><sub>Enterprise Tenants</sub></td>
+    <td align="center"><h2>7,000+</h2><sub>Live Delivery Agents</sub></td>
+    <td align="center"><h2>50+</h2><sub>Public Repositories</sub></td>
+    <td align="center"><h2>5+</h2><sub>Years Shipping Production</sub></td>
+  </tr>
+</table>
+
 ---
 
 ## 🏛️ 01 // Flagship Enterprise Systems & SaaS Platforms
@@ -146,7 +172,44 @@
 
 ---
 
-## 📦 03 // Verified Open-Source Packages & GitHub Repositories
+## 🚀 03 // Latest Builds — New Projects (2025 – 2026)
+
+Recent work spanning ERP engines, desktop POS, accounting, middleware and booking systems.
+
+| Project | What it is | Stack | Repo |
+| :--- | :--- | :--- | :---: |
+| **`ERPtenancy`** | Multi-tenant ERP foundation with tenant isolation and per-tenant configuration. | `Laravel` `Blade` `Multi-Tenancy` | [**Repo ↗**](https://github.com/dhiaamostafa46/ERPtenancy) |
+| **`lineERP`** | Line-of-business ERP application for day-to-day operations management. | `Laravel` `Blade` | [**Repo ↗**](https://github.com/dhiaamostafa46/lineERP) |
+| **`business-erp`** | Business management ERP covering core back-office workflows. | `PHP` `Laravel` | [**Repo ↗**](https://github.com/dhiaamostafa46/business-erp) |
+| **`ERPNODEJS`** | Node.js / TypeScript ERP back-end rewrite with a modern API-first design. | `TypeScript` `Node.js` | [**Repo ↗**](https://github.com/dhiaamostafa46/ERPNODEJS) |
+| **`Accounting-System`** | Accounting system with ledger, invoicing and reporting modules. | `TypeScript` | [**Repo ↗**](https://github.com/dhiaamostafa46/Accounting-System) |
+| **`pos-desktop`** | Desktop Point-of-Sale client for retail counters. | `C#` `.NET` `Desktop` | [**Repo ↗**](https://github.com/dhiaamostafa46/pos-desktop) |
+| **`Evix-V2`** | Next-generation Evix Cloud ERP interface and architecture. | `Laravel` `Blade` | [**Repo ↗**](https://github.com/dhiaamostafa46/Evix-V2) |
+| **`Middleware`** | Reusable PHP middleware layer for request handling and API integrations. | `PHP` | [**Repo ↗**](https://github.com/dhiaamostafa46/Middleware) |
+| **`appointment-challenge`** | Appointment-booking engineering challenge solution. | `TypeScript` | [**Repo ↗**](https://github.com/dhiaamostafa46/appointment-challenge) |
+| **`dashboard`** | Admin dashboard front-end in TypeScript. | `TypeScript` | [**Repo ↗**](https://github.com/dhiaamostafa46/dashboard) |
+| **`btc`** | Crypto / BTC tracking application. | `TypeScript` | [**Repo ↗**](https://github.com/dhiaamostafa46/btc) |
+| **`profile-dev`** | Developer profile / portfolio application. | `TypeScript` | [**Repo ↗**](https://github.com/dhiaamostafa46/profile-dev) |
+| **`construction-website`** | Corporate website for construction & contracting companies. | `HTML` `CSS` | [**Repo ↗**](https://github.com/dhiaamostafa46/construction-website) |
+
+<details>
+  <summary><strong>🗄️ Earlier ERP & vertical-solution repositories</strong></summary>
+  <br/>
+
+  - [**`HROREX`**](https://github.com/dhiaamostafa46/HROREX) — HR management system (Laravel / Blade).
+  - [**`constructionOREX`**](https://github.com/dhiaamostafa46/constructionOREX) — Construction project management system.
+  - [**`ElectricHotpital`**](https://github.com/dhiaamostafa46/ElectricHotpital) — Hospital management system.
+  - [**`beauty`**](https://github.com/dhiaamostafa46/beauty) — Beauty salon booking & management.
+  - [**`ERP_node`**](https://github.com/dhiaamostafa46/ERP_node) — Earlier Node-based ERP prototype.
+  - [**`ERP_APP`**](https://github.com/dhiaamostafa46/ERP_APP) / [**`ERP_APP5`**](https://github.com/dhiaamostafa46/ERP_APP5) — Store & inventory ERP front-ends.
+  - [**`adminPanel_ERP`**](https://github.com/dhiaamostafa46/adminPanel_ERP) — ERP admin panel.
+  - [**`admin-Ecommerce-shop`**](https://github.com/dhiaamostafa46/admin-Ecommerce-shop) — E-commerce admin back-office.
+
+</details>
+
+---
+
+## 📦 04 // Verified Open-Source Packages & GitHub Repositories
 
 Direct links to my core open-source SDKs, FinTech gateways, and enterprise repositories:
 
@@ -182,7 +245,7 @@ Direct links to my core open-source SDKs, FinTech gateways, and enterprise repos
 
 ---
 
-## 💼 04 // Executive Career Timeline & Contact
+## 💼 05 // Executive Career Timeline & Contact
 
 - **Senior Software Engineer & ERP Architect** — **Eyein Technology / Bander Trading Co.** *(2023 – Present | Riyadh, Saudi Arabia 🇸🇦)*
   - Architected **Evix Cloud ERP** (serving **500+ enterprise clients**) and real-time logistics infrastructure (**7,000+ active delivery agents**).
